@@ -24,19 +24,20 @@
 
 <img align="center" alt="Coding" src="https://cdn.dribbble.com/users/1059583/screenshots/4171367/coding-freak.gif" />
 
-## About me &#128513;
-<p>
-<b>
-I am Saif, an AI/ML Engineer passionate about model development and system architecture &#128525;. I have strong expertise in building enterprise-level applications leveraging LLMs, GenAI, and Computer Vision.
+## About Me 👋
 
-I work on delivering scalable solutions using AWS and MLOps best practices, often integrating them with full-stack interfaces in React and Flutter. I am currently focused on Agentic AI and multimodal architectures to drive measurable business impact.
+I'm **Saif**, an AI/ML Engineer specializing in production-grade machine learning systems and scalable architectures. My work centers on transforming complex AI concepts into tangible solutions that drive real-world impact.
 
-Working with you is already a pleasure for me &#128519;
-</b>
-</p>
+### What I Build
+I architect and deploy enterprise applications powered by **LLMs, Generative AI, and Computer Vision**, with a focus on:
+- Agentic AI systems and multimodal architectures
+- Cloud-native ML pipelines on AWS with robust MLOps practices
+- Full-stack implementations bridging AI backends with React and Flutter frontends
 
-- 🔭 I’m currently hacking with **GenAI, LLMs, and Voice Agents**
-- 🌱 I’m currently building **Scalable Neural Networks & Intelligent Apps**
+### My Approach
+I believe in building AI solutions that aren't just technically sophisticated, but also **practical, scalable, and maintainable**. Every project is an opportunity to push boundaries while keeping production realities in mind.
+
+**Let's build something impactful together** 🚀
 
 <br>
 
